@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian Market Dashboard</title>
+<!-- DESIGN: colors, fonts, spacing -> edit style.css.  LAYOUT: reorder, delete or rename the <section> blocks below.
+     DATA: filled automatically by app.js from data-daily.json / data-weekly.json (do not edit those). -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div>
+      <div class="eyebrow" id="updated">Loading...</div>
+      <h1>Indian Market Dashboard</h1>
+    </div>
+    <div class="top-right">
+      <span id="mood" class="badge">-</span>
+      <div class="toggle">
+        <button data-mode="daily">Daily</button>
+        <button data-mode="weekly">Weekly</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="message" class="notice" hidden></div>
+
+  <!-- Top cards: Nifty, Sensex, Bank Nifty, India VIX -->
+  <section id="cards" class="cards"></section>
+
+  <!-- Breadth bar -->
+  <section class="card"><h2>Market breadth (Nifty 50)</h2><div id="breadth"></div></section>
+
+  <!-- Summary -->
+  <section class="card"><h2>Summary</h2><div id="summary" class="summary"></div></section>
+
+  <!-- Trend charts -->
+  <section class="card"><h2>Trend - last 60 sessions</h2><div id="charts" class="charts"></div></section>
+
+  <div class="grid2">
+    <section class="card"><h2 id="sector-title">Sector performance</h2><div id="sectors"></div></section>
+    <section class="card"><h2>Top movers (Nifty 50)</h2><div id="movers"></div></section>
+  </div>
+
+  <section class="card"><h2>Indian indices</h2><div id="indices" class="scroll"></div></section>
+
+  <div class="grid2">
+    <section class="card"><h2>Global markets</h2><div id="global" class="scroll"></div></section>
+    <section class="card"><h2>Currency, commodities &amp; rates</h2><div id="macro" class="scroll"></div></section>
+  </div>
+
+  <section class="card"><h2>Headlines</h2><div id="news" class="news"></div></section>
+</main>
+
+<footer class="wrap">
+  Data: Yahoo Finance and public news RSS feeds; may be delayed or unofficial. Educational use only, not investment advice.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
